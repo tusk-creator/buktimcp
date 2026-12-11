@@ -1,0 +1,12 @@
+Faktur Nomor 102 — Warung Pintar
+Tanggal: 10 Desember 2026
+Pelanggan: Budi
+
+Rincian:
+- Gula 2 kg x Rp17.000 = Rp34.000
+- Beras 5 kg x Rp12.500 = Rp62.500
+- Minyak goreng 1 liter x Rp38.000 = Rp38.000
+
+Subtotal: Rp134.500
+Diskon 5% (pembelian di atas Rp100.000): Rp6.725
+Total: Rp127.775

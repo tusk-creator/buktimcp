@@ -1,0 +1,6 @@
+Aturan Warung Pintar
+1. Jam buka 07:00-21:00 WIB setiap hari.
+2. Pembayaran tunai dan QRIS.
+3. Barang yang sudah dibeli tidak bisa ditukar, kecuali rusak saat diterima.
+4. Harga di daftar ini berlaku 1-31 Desember 2026.
+5. Diskon 5% untuk pembelian di atas Rp100.000, berlaku sekali per hari per pelanggan.
